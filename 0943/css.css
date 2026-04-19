@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0a4a82 url('backg.jpg') repeat-x top left;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: #999999;
+}
+
+#sitebox {
+  width: 780px;
+  margin: 20px auto;
+  background-color: #ffffff;
+}
+
+#header {
+  height: 90px;
+  background: #f6f6f6 url('headgradient.png') repeat-x top left;
+  position: relative;
+}
+
+#header h1 {
+  margin: 0;
+  padding: 20px 0 0 20px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 44px;
+  color: #92b865;
+  font-weight: normal;
+}
+
+#header .subtitle {
+  position: absolute;
+  top: 35px;
+  right: 20px;
+  color: #cccccc;
+  font-size: 11px;
+}
+
+#navigation {
+  background: #f6f6f6 url('dots.png') repeat-x bottom left;
+  padding: 10px 20px;
+  border-top: 1px dotted #dcdcdc;
+  border-bottom: 1px dotted #dcdcdc;
+}
+
+#navigation a {
+  color: #a0a0a0;
+  text-decoration: none;
+  margin-right: 25px;
+  font-size: 13px;
+}
+
+#navigation a:hover {
+  color: #92b865;
+}
+
+#banner {
+  width: 780px;
+  height: 195px;
+  display: block;
+}
+
+#banner img {
+  display: block;
+}
+
+#content-wrap {
+  width: 100%;
+}
+
+#lcontent {
+  float: left;
+  width: 390px;
+  padding: 25px;
+}
+
+#rcontent {
+  float: right;
+  width: 289px;
+  padding: 25px;
+  border-left: 1px dotted #dcdcdc;
+}
+
+h2 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 1px dotted #dcdcdc;
+  padding-bottom: 5px;
+}
+
+#lcontent h2 {
+  color: #1a4d80;
+  text-transform: uppercase;
+}
+
+#rcontent h2 {
+  color: #e57d3c;
+  text-transform: uppercase;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  margin-top: 0;
+  text-align: justify;
+}
+
+a {
+  color: #92b865;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.clear {
+  clear: both;
+}
+
+#footer {
+  text-align: center;
+  padding: 20px;
+  color: #b0b0b0;
+  font-size: 11px;
+  border-top: 1px dotted #dcdcdc;
+  background: #fdfdfd;
+}
+
+.bottom-link {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.bottom-link a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.bottom-link a:hover {
+  text-decoration: underline;
+}
